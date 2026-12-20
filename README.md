@@ -1,6 +1,6 @@
 # legacy-domain-redirects
 
-旧サブドメインを `https://www.hiroxto.net` 配下へ恒久リダイレクトするためのCloudflare Workers。
+旧サブドメインを `https://hiroxto.net` 配下へ恒久リダイレクトするためのCloudflare Workers。
 
 ## Development
 

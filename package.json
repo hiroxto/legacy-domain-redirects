@@ -7,7 +7,8 @@
   "scripts": {
     "dev": "cf dev",
     "build": "cf build",
-    "deploy": "cf deploy"
+    "deploy": "cf deploy",
+    "aggregate:bot-access": "node scripts/aggregate-bot-access.ts"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^2.0.3",

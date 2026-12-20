@@ -19,14 +19,6 @@ const getRedirectUrl = (url: URL): string => {
   switch (hostname) {
     case "www.hiroxto.net":
       return `${APEX_DOMAIN}${pathname}`;
-    case "swarm-checkin-regulation-checker.hiroxto.net":
-      return `${APEX_DOMAIN}/tools/swarm-checkin-regulation-checker`;
-    case "fare-ticket-route-planning.hiroxto.net":
-      if (pathname === "/states") {
-        return `${APEX_DOMAIN}/tools/fare-ticket-route-planner/states`;
-      }
-
-      return `${APEX_DOMAIN}/tools/fare-ticket-route-planner`;
     case "utils.hiroxto.net":
       return utilsRedirectMap[pathname] ?? APEX_DOMAIN;
     default:

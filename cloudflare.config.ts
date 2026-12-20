@@ -9,8 +9,6 @@ export default defineConfig({
     entrypoint,
     domains: [
       "www.hiroxto.net",
-      "swarm-checkin-regulation-checker.hiroxto.net",
-      "fare-ticket-route-planning.hiroxto.net",
       "utils.hiroxto.net",
     ],
     observability: {
